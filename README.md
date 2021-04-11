@@ -1,6 +1,6 @@
 ## 一款迷你型的植物浇水系统，包括代码、电路板原理图PCB图和适用3D打印的外壳
-![](https://github.com/jie326513988/Arduino-Water-the-plants/blob/master/picture/v9.2-001.png)
-![](https://github.com/jie326513988/Arduino-Water-the-plants/blob/master/picture/v9.1%2B%20(6).jpg)
+![](https://gitee.com/Lichengjiez/Arduino-Water-the-plants/raw/master/picture/v9.2-001.png)
+![](https://gitee.com/Lichengjiez/Arduino-Water-the-plants/raw/master/picture/v9.1%2B%20(6).jpg)
 #### 注意！所有版本PCB未加到电池低压保护，电池过放会导致电池寿命下降，请使用带保护板的电池，不要让电池电压低于3.0V。
 #### 2021-4-11 v1.1.4c版本发布
 * 1.修正休眠时间单位显示错误问题
@@ -47,11 +47,11 @@
       方法b：买一块UNO，上传好程序，将芯片拆下来再焊到浇水板子上
       方法c：使用Arduino uno作为icsp烧录器对空芯片进行烧录引导，再通过CH340上传程序
     3.使用ch340模块更新程序，需要手动复位，打开Arduino IDE，文件-首选项-显示详情输出-上传勾选，点击主界面上传按钮，看到下方出现Overriding Baud Rate: 115200，迅速按下复位按钮即可更新程序
-![](https://github.com/jie326513988/Arduino-Water-the-plants/blob/master/picture/PCB(1).png)
-![](https://github.com/jie326513988/Arduino-Water-the-plants/blob/master/picture/PCB(2).png)
-![](https://github.com/jie326513988/Arduino-Water-the-plants/blob/master/picture/v9.1%2B%20(1).jpg)
-![](https://github.com/jie326513988/Arduino-Water-the-plants/blob/master/picture/v9.1%2B%20(2).jpg)
-![](https://github.com/jie326513988/Arduino-Water-the-plants/blob/master/picture/v9.1%2B%20(3).jpg)
-![](https://github.com/jie326513988/Arduino-Water-the-plants/blob/master/picture/v9.1%2B%20(4).jpg)
-![](https://github.com/jie326513988/Arduino-Water-the-plants/blob/master/picture/v9.1%2B%20(5).jpg)
-![](https://github.com/jie326513988/Arduino-Water-the-plants/blob/master/picture/UI_SET.jpg)
+![](https://gitee.com/Lichengjiez/Arduino-Water-the-plants/raw/master/picture/PCB(1).png)
+![](https://gitee.com/Lichengjiez/Arduino-Water-the-plants/raw/master/picture/PCB(2).png)
+![](https://gitee.com/Lichengjiez/Arduino-Water-the-plants/raw/master/picture/v9.1%2B%20(1).jpg)
+![](https://gitee.com/Lichengjiez/Arduino-Water-the-plants/raw/master/picture/v9.1%2B%20(2).jpg)
+![](https://gitee.com/Lichengjiez/Arduino-Water-the-plants/raw/master/picture/v9.1%2B%20(3).jpg)
+![](https://gitee.com/Lichengjiez/Arduino-Water-the-plants/raw/master/picture/v9.1%2B%20(4).jpg)
+![](https://gitee.com/Lichengjiez/Arduino-Water-the-plants/raw/master/picture/v9.1%2B%20(5).jpg)
+![](https://gitee.com/Lichengjiez/Arduino-Water-the-plants/raw/master/picture/UI_SET.jpg)
